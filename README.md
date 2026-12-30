@@ -1,6 +1,16 @@
 ### Network & Security Engineer
 
-I design, configure, and troubleshoot enterprise and home-lab network infrastructures, focusing on routing, switching, high availability, and network security.
+I design, configure, and troubleshoot enterprise and home-lab network infrastructures, focusing on routing, switching, high availability, network security, and embedded hardware prototyping.
+
+---
+
+### Core Skills & Capabilities
+
+* **Network Architecture & Routing:** Designing segmented networks with 802.1Q VLANs, Inter-VLAN routing, static and dynamic routing protocols (OSPF, BGP, eBGP, iBGP).
+* **High Availability & Loop Prevention:** Implementing gateway redundancy via VRRP and Layer 2 loop prevention using STP and RSTP across multi-vendor environments.
+* **Network Security & Traffic Analysis:** Configuring ACLs, NAT/PAT, firewall policies, wireless security (WPA2/WPA3), and performing packet inspection and vulnerability scanning with Wireshark and Nmap.
+* **System Administration & Automation:** Managing Linux, Windows, and RouterOS environments; writing automation and utility scripts in Python, Bash, Shell, and C.
+* **Embedded & IoT Prototyping:** Programming and interfacing microcontrollers (ESP32, mCore) for hardware control and networked IoT solutions.
 
 ---
 
@@ -22,6 +32,10 @@ I design, configure, and troubleshoot enterprise and home-lab network infrastruc
 ![MikroTik](https://img.shields.io/badge/MikroTik-293239?style=for-the-badge&logo=mikrotik&logoColor=white)
 ![Cisco](https://img.shields.io/badge/Cisco-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white)
 ![OpenWrt](https://img.shields.io/badge/OpenWrt-00B5E2?style=for-the-badge&logo=openwrt&logoColor=white)
+
+**Microcontrollers**  
+![ESP32](https://img.shields.io/badge/ESP32-E7352C?style=for-the-badge&logo=espressif&logoColor=white)
+![mCore](https://img.shields.io/badge/mCore-00979D?style=for-the-badge&logo=arduino&logoColor=white)
 
 **Tools**  
 ![Nmap](https://img.shields.io/badge/Nmap-0E4F88?style=for-the-badge&logo=nmap&logoColor=white)
